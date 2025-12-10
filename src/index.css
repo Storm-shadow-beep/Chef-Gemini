@@ -1,0 +1,282 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
+
+
+/*.image-container{
+  width: 240pt;
+  height: 150px;
+}
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.icon{
+  height: 15pt;
+  padding-right: 7pt;
+}
+
+.age{
+  align-items: center;
+}
+
+body{
+  display: flex;
+  justify-content: center;
+}
+
+.hr{
+  gap: 10pt;
+}
+
+.container{
+  margin: 22pt;
+  background-color: gray;
+  width: 240pt;
+  border-radius: 12pt;
+}*/
+
+
+/* CSS FOR TRAVEL JOURNEY*/
+
+body{
+  margin: 0;
+  background-color: #FAFAF8;
+}
+
+header{
+  box-shadow: 0px 1px 3px 0px rgba(0,0,0,0.10), 0px 1px 2px 0px rgba(0, 0, 0, 0);
+  gap: 10pt;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 54pt;
+  justify-content: center;
+  background-color: white;
+}
+
+
+header>img{
+  height: 100pt;
+  width: 50pt;
+  object-fit: contain;
+}
+
+#root {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+form{
+  margin: 40pt;
+  display: flex;
+  justify-content: center;
+  gap: 12pt;
+  align-items: center;
+}
+
+#box{
+  height: 22pt;
+  min-width: 150pt;
+  max-width: 400pt;
+  border-radius: 3pt;
+  border: 1px solid #D1D5DB;
+  box-shadow: 0px 1px px 0px rgba(0,0,0,0.05);
+  flex-grow: 1;
+  /* color: ; */
+}
+
+.ls{
+  /* margin-left: 250pt; */
+  margin-top: 20pt;
+  margin-bottom: 20pt;
+}
+
+
+#add{
+height: 24pt;
+width: 170pt;
+background-color: black;
+color: white;
+border: none;
+border-radius: 3pt;
+} 
+
+.section{
+  margin-left: 220pt;
+  margin-top: 20pt;
+}
+
+
+.popup{
+  display: flex;
+  gap: 70pt;
+  align-items: center;
+  background-color: #e0e0e0;
+  width: 460pt;
+  padding: 10pt;
+  border-radius: 10pt;
+  height: 60pt;
+}
+
+
+.getrec{
+  height: 24pt;
+  width:90pt;
+  color: white;
+  background-color: #f1995ef5;
+  border: none;
+  border-radius: 3pt;
+}
+
+.getrec:hover{
+  background-color: black;
+  color: white;
+}
+
+.suggested-recipe{
+  color:#475467;
+  line-height: 28px;
+  font-size: 1.125rem;
+  font-weight: 400;
+  margin-left: 220pt;
+  margin-right: 220pt;
+}
+
+.suggested-recipe ul li, .suggested-recipe ol li {
+  margin-bottom: 8px;
+}
+
+/* CSS FOR TRAVEL JOURNEY*/
+
+/*CSS FOR STATE TRIAL EXERCISE*/
+
+
+/* CSS FOR CALCULATOR*/
+
+
+/*body{
+  background-color: black;
+}
+
+.count{
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  align-items: baseline; 
+  margin-top: 200pt;
+
+}
+
+div{
+  display: flex;
+  align-content: center;
+  justify-content: center;
+}
+
+
+.one{
+  background-color: white;
+  height: 20pt;
+  width: 18pt;
+  border-radius: 12pt;
+  justify-content: center;
+  align-items: center;
+}
+
+.three{
+  background-color: white;
+  height: 20pt;
+  width: 18pt;
+  border-radius: 16pt;
+}
+
+.two{
+  height: 60pt;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 36pt;
+  background-color: gray;
+  border-radius: 19pt;
+}
+
+p{
+  font: 300;
+  font-family: 'Courier New', Courier, monospace;
+  color: white;
+  display: block;
+}
+*/
+/* CSS FOR CALCULATOR*/
+
